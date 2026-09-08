@@ -54,7 +54,7 @@ class CRM_MuntpuntRider_Event {
       "Rechthoekige tafels hout" => "Rider_Meubilair_Technisch_materiaal.Rechthoekige_tafels_hout",
       "Cocktailtafels" => "Rider_Meubilair_Technisch_materiaal.Cocktailtafels",
       "Conferentiestoelen" => "Rider_Meubilair_Technisch_materiaal.Conferentiestoelen",
-      "Clubzetels" => "Rider_Meubilair_Technisch_materiaal.Clubzetels",
+      "Panel stoelen" => "Rider_Meubilair_Technisch_materiaal.Clubzetels",
       "Klapstoelen" => "Rider_Meubilair_Technisch_materiaal.Klapstoelen",
       "Kartonnen krukjes" => "Rider_Meubilair_Technisch_materiaal.Kartonnen_krukjes",
       "Kussens" => "Rider_Meubilair_Technisch_materiaal.Kussens",
@@ -141,7 +141,8 @@ class CRM_MuntpuntRider_Event {
       'Agora Infohoek',
       '+5',
       'Duikboot +1',
-      'Jeugdbib +1'
+      'Jeugdbib +1',
+      'Studiezaal +3'
     ];
 
     $roomsAsString = implode(', ', $event['extra_evenement_info.muntpunt_zalen:label']);
