@@ -130,7 +130,6 @@ class CRM_MuntpuntRider_Event {
       'Literair Salon',
       'Mallemunt',
       'Stadsoase Muntpunt Café',
-      'De Spot',
       'De Grid',
       'Luifel',
       'Zinneke',
