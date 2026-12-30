@@ -140,7 +140,12 @@ class CRM_MuntpuntRider_Event {
       'verdieping +5',
       'Duikboot +1',
       'Jeugdbib +1',
-      'Studiezaal +3'
+      'Studiezaal +3',
+      'Duikboot +1',
+      'Loge Literair Salon S1',
+      'verdieping +2',
+      'verdieping +3',
+      'verdieping +4'
     ];
 
     $roomsAsString = implode(', ', $event['extra_evenement_info.muntpunt_zalen:label']);
